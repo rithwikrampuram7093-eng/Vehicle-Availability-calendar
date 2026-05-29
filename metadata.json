@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Availability Calendar",
+  "description": "A clean, basic student-friendly interactive calendar to manage, book, and schedule maintenance for a fleet of vehicles with local storage and full standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
